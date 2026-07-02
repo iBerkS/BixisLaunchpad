@@ -1,0 +1,18 @@
+name: BixisLaunchpad
+version: '1.0.0'
+main: net.bixis.launchpad.BixisLaunchpadPlugin
+api-version: '1.21'
+description: Block-specific launchpads for Paper servers
+authors:
+  - Bixis
+
+commands:
+  launchpad:
+    description: Manage launchpad blocks
+    usage: /launchpad <set|remove|list|tp>
+    permission: bixislaunchpad.admin
+
+permissions:
+  bixislaunchpad.admin:
+    description: Access to all launchpad admin commands
+    default: op
